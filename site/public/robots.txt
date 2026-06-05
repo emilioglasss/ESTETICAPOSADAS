@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://estanciateckalodge.com/sitemap.xml

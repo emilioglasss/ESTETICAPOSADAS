@@ -1,0 +1,23 @@
+{
+  "name": "notion-prospeccion-crm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI CRM de prospeccion para Notion usando la API REST oficial.",
+  "scripts": {
+    "crm": "tsx src/cli.ts",
+    "setup": "tsx src/cli.ts setup",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
